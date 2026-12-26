@@ -131,7 +131,7 @@ Since 08/2019
 
 ## TALKS
 
-  - [Bringing Spherinator into SUE with an AI agent](https://github.com/BerndDoser/Dynaverse-Retreat/)  
+  - [Bringing Spherinator into SUE with an AI agent](https://bernddoser.github.io/Dynaverse-Retreat/)  
     [DynaVerse Retreat 2026](https://dynaverse.astro.uni-koeln.de/annual-retreat-2026), in Bensberg
   - [From Visualization to Knowledge Discovery](https://bernddoser.github.io/PASC26/)  
     [PASC26](https://pasc-conference.org/editions/pasc26/), 2026 in Bernd, Switzerland
